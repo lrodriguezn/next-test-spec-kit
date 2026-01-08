@@ -16,18 +16,16 @@ https://vercel.com/templates/next.js/next-js-and-shadcn-ui-admin-dashboard
    uvx --from git+https://github.com/github/spec-kit.git specify init --here
 
 # Promts 1 /speckit.constitution
-/speckit.constitution Aplicación web creada con Next.js, TypeScript, Tailwind CSS v4 y Shadcn UI, debe tener en cuenta las siguientes características:
+/speckit.constitution Aplicación web saass creada con Next.js, TypeScript, Tailwind CSS v4 y Shadcn UI, debe tener en cuenta las siguientes características:
+No se requieren Pruebas
 Cree la menor cantidad de componentes
 Reutilice tantos componentes y estilos como sea posible
-No se requieren pruebas
 Responsivo y compatible con dispositivos móviles
 Ajustes preestablecidos de temas personalizables (modos claros/oscuros con esquemas de colores como mandarina, brutalista y más)
 Diseños flexibles (barra lateral plegable, anchos de contenido variables)
 Flujos y pantallas de autenticación
 Paneles de control prediseñados (predeterminado, CRM, finanzas) y próximamente habrá más.
 Control de acceso basado en roles (RBAC) con interfaz de usuario basada en configuración y compatibilidad con múltiples inquilinos (planificado)
-
-/speckit.specify 
 
 # Promts 2 /speckit.specify
 /speckit.specify mejora la página actual dashboard/crm para añadir un DropdownMenuContent al button de acciones de la tabla de Recent Leads que permita realizar las operaciones de Editar, modificar, eliminar un leads. 

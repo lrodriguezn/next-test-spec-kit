@@ -1,50 +1,70 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Next Test Spec Kit Constitution
 
-## Core Principles
+Version: 1.0.0
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+Ratification Date: 2026-01-08
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Last Amended: 2026-01-08
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+## Principles
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Tecnología Base
+La aplicación debe ser construida utilizando Next.js para el framework, TypeScript para tipado, Tailwind CSS v4 para estilos, y Shadcn UI para componentes de UI.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+Rationale: Para asegurar consistencia, rendimiento y facilidad de desarrollo.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Sin Pruebas
+El proyecto no incluirá pruebas automatizadas.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+Rationale: Para simplificar el desarrollo y reducir overhead.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Minimización de Componentes
+Desarrollar la menor cantidad posible de componentes nuevos, reutilizando existentes.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Rationale: Para mantener el código limpio y eficiente.
+
+### Reutilización Máxima
+Maximizar la reutilización de componentes y estilos a través del proyecto.
+
+Rationale: Para consistencia y reducción de duplicación.
+
+### Diseño Responsivo
+La aplicación debe ser completamente responsiva y compatible con móviles.
+
+Rationale: Para una experiencia de usuario óptima en todos los dispositivos.
+
+### Temas Personalizables
+Soporte para modos claro/oscuro y esquemas de colores personalizables incluyendo mandarina, brutalista, etc.
+
+Rationale: Para personalización del usuario.
+
+### Diseños Flexibles
+Incluir barra lateral plegable y anchos de contenido ajustables.
+
+Rationale: Para adaptabilidad en diferentes contextos.
+
+### Autenticación Completa
+Implementar flujos completos de autenticación con múltiples pantallas.
+
+Rationale: Para seguridad y acceso controlado.
+
+### Dashboards Prediseñados
+Proporcionar dashboards prediseñados para default, CRM, finanzas, con expansión futura.
+
+Rationale: Para cubrir casos de uso comunes.
+
+### Control de Acceso RBAC
+Implementar RBAC con UI configurable y soporte planificado para multi-tenant.
+
+Rationale: Para gestión de permisos y escalabilidad.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### Amendment Procedure
+Cambios pueden ser propuestos por desarrolladores y aprobados por consenso o líder del proyecto.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### Versioning Policy
+Versiones siguen semver: MAJOR para cambios incompatibles, MINOR para adiciones, PATCH para correcciones.
+
+### Compliance Review
+Revisiones periódicas para asegurar adherencia a principios.
